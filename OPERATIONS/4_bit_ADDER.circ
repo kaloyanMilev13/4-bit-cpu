@@ -144,11 +144,6 @@
       <a name="incoming" val="4"/>
       <a name="spacing" val="2"/>
     </comp>
-    <comp lib="0" loc="(570,1310)" name="Splitter">
-      <a name="fanout" val="4"/>
-      <a name="incoming" val="4"/>
-      <a name="spacing" val="2"/>
-    </comp>
     <comp lib="0" loc="(570,1450)" name="Splitter">
       <a name="fanout" val="4"/>
       <a name="incoming" val="4"/>
