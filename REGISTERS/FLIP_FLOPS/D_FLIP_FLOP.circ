@@ -72,18 +72,22 @@
       <a name="appearance" val="classic"/>
       <a name="label" val="D"/>
     </comp>
-    <comp lib="0" loc="(670,760)" name="Pin">
+    <comp lib="0" loc="(610,760)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="north"/>
       <a name="label" val="CLK"/>
     </comp>
-    <comp lib="1" loc="(1080,520)" name="NOT Gate"/>
+    <comp lib="0" loc="(720,760)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="north"/>
+      <a name="label" val="CLR"/>
+    </comp>
+    <comp lib="1" loc="(1020,520)" name="NOT Gate"/>
     <comp loc="(1310,500)" name="D_LATCH"/>
     <comp loc="(530,440)" name="MUX_2to1"/>
     <comp loc="(940,500)" name="D_LATCH"/>
-    <wire from="(1030,520)" to="(1030,640)"/>
-    <wire from="(1030,520)" to="(1050,520)"/>
-    <wire from="(1080,520)" to="(1090,520)"/>
+    <wire from="(1020,520)" to="(1090,520)"/>
+    <wire from="(1090,540)" to="(1090,720)"/>
     <wire from="(120,480)" to="(310,480)"/>
     <wire from="(1310,500)" to="(1360,500)"/>
     <wire from="(1360,370)" to="(1360,500)"/>
@@ -93,75 +97,19 @@
     <wire from="(260,370)" to="(260,440)"/>
     <wire from="(260,440)" to="(310,440)"/>
     <wire from="(530,440)" to="(690,440)"/>
-    <wire from="(670,520)" to="(670,760)"/>
-    <wire from="(670,520)" to="(700,520)"/>
+    <wire from="(610,520)" to="(610,760)"/>
+    <wire from="(610,520)" to="(640,520)"/>
+    <wire from="(640,520)" to="(640,640)"/>
+    <wire from="(640,520)" to="(720,520)"/>
+    <wire from="(640,640)" to="(970,640)"/>
     <wire from="(690,440)" to="(690,500)"/>
     <wire from="(690,500)" to="(720,500)"/>
-    <wire from="(700,520)" to="(700,640)"/>
-    <wire from="(700,520)" to="(720,520)"/>
-    <wire from="(700,640)" to="(1030,640)"/>
+    <wire from="(720,540)" to="(720,720)"/>
+    <wire from="(720,720)" to="(1090,720)"/>
+    <wire from="(720,720)" to="(720,760)"/>
     <wire from="(940,500)" to="(1090,500)"/>
-  </circuit>
-  <circuit name="D_LATCH">
-    <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="D_LATCH"/>
-    <a name="circuitnamedboxfixedsize" val="true"/>
-    <a name="simulationFrequency" val="1.0"/>
-    <comp lib="0" loc="(100,200)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="label" val="D"/>
-    </comp>
-    <comp lib="0" loc="(580,270)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="NOT_Q"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(700,230)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="west"/>
-      <a name="label" val="Q"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(90,340)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="label" val="E"/>
-    </comp>
-    <comp lib="1" loc="(170,200)" name="NOT Gate"/>
-    <comp lib="1" loc="(330,220)" name="NAND Gate"/>
-    <comp lib="1" loc="(330,460)" name="NAND Gate"/>
-    <comp lib="1" loc="(460,270)" name="NAND Gate"/>
-    <comp lib="1" loc="(460,410)" name="NAND Gate"/>
-    <wire from="(100,200)" to="(120,200)"/>
-    <wire from="(120,200)" to="(120,480)"/>
-    <wire from="(120,200)" to="(140,200)"/>
-    <wire from="(120,480)" to="(270,480)"/>
-    <wire from="(170,200)" to="(270,200)"/>
-    <wire from="(210,240)" to="(210,340)"/>
-    <wire from="(210,240)" to="(270,240)"/>
-    <wire from="(210,340)" to="(210,440)"/>
-    <wire from="(210,440)" to="(270,440)"/>
-    <wire from="(330,220)" to="(350,220)"/>
-    <wire from="(330,460)" to="(350,460)"/>
-    <wire from="(350,220)" to="(350,250)"/>
-    <wire from="(350,250)" to="(400,250)"/>
-    <wire from="(350,430)" to="(350,460)"/>
-    <wire from="(350,430)" to="(400,430)"/>
-    <wire from="(370,310)" to="(370,390)"/>
-    <wire from="(370,310)" to="(530,310)"/>
-    <wire from="(370,390)" to="(400,390)"/>
-    <wire from="(380,290)" to="(380,370)"/>
-    <wire from="(380,290)" to="(400,290)"/>
-    <wire from="(380,370)" to="(540,370)"/>
-    <wire from="(460,270)" to="(530,270)"/>
-    <wire from="(460,410)" to="(540,410)"/>
-    <wire from="(530,270)" to="(530,310)"/>
-    <wire from="(530,270)" to="(580,270)"/>
-    <wire from="(540,370)" to="(540,410)"/>
-    <wire from="(540,410)" to="(690,410)"/>
-    <wire from="(690,230)" to="(690,410)"/>
-    <wire from="(690,230)" to="(700,230)"/>
-    <wire from="(90,340)" to="(210,340)"/>
+    <wire from="(970,520)" to="(970,640)"/>
+    <wire from="(970,520)" to="(990,520)"/>
   </circuit>
   <circuit name="MUX_2to1">
     <a name="appearance" val="logisim_evolution"/>
@@ -204,5 +152,77 @@
     <wire from="(330,300)" to="(330,370)"/>
     <wire from="(330,300)" to="(360,300)"/>
     <wire from="(410,280)" to="(520,280)"/>
+  </circuit>
+  <circuit name="D_LATCH">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="D_LATCH"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(100,200)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="D"/>
+    </comp>
+    <comp lib="0" loc="(380,550)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="north"/>
+      <a name="label" val="CLR"/>
+    </comp>
+    <comp lib="0" loc="(580,270)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="Q"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(580,410)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="NOT_Q"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(90,340)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="E"/>
+    </comp>
+    <comp lib="1" loc="(170,480)" name="NOT Gate"/>
+    <comp lib="1" loc="(330,220)" name="NAND Gate"/>
+    <comp lib="1" loc="(330,460)" name="NAND Gate"/>
+    <comp lib="1" loc="(380,490)" name="NOT Gate">
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="1" loc="(460,270)" name="NAND Gate"/>
+    <comp lib="1" loc="(460,410)" name="NAND Gate">
+      <a name="inputs" val="3"/>
+    </comp>
+    <wire from="(100,200)" to="(120,200)"/>
+    <wire from="(120,200)" to="(120,480)"/>
+    <wire from="(120,200)" to="(270,200)"/>
+    <wire from="(120,480)" to="(140,480)"/>
+    <wire from="(170,480)" to="(270,480)"/>
+    <wire from="(210,240)" to="(210,340)"/>
+    <wire from="(210,240)" to="(270,240)"/>
+    <wire from="(210,340)" to="(210,440)"/>
+    <wire from="(210,440)" to="(270,440)"/>
+    <wire from="(330,220)" to="(350,220)"/>
+    <wire from="(330,460)" to="(350,460)"/>
+    <wire from="(350,220)" to="(350,250)"/>
+    <wire from="(350,250)" to="(400,250)"/>
+    <wire from="(350,430)" to="(350,460)"/>
+    <wire from="(350,430)" to="(400,430)"/>
+    <wire from="(370,310)" to="(370,390)"/>
+    <wire from="(370,310)" to="(530,310)"/>
+    <wire from="(370,390)" to="(400,390)"/>
+    <wire from="(380,290)" to="(380,370)"/>
+    <wire from="(380,290)" to="(400,290)"/>
+    <wire from="(380,370)" to="(540,370)"/>
+    <wire from="(380,410)" to="(380,490)"/>
+    <wire from="(380,410)" to="(400,410)"/>
+    <wire from="(380,520)" to="(380,550)"/>
+    <wire from="(460,270)" to="(530,270)"/>
+    <wire from="(460,410)" to="(540,410)"/>
+    <wire from="(530,270)" to="(530,310)"/>
+    <wire from="(530,270)" to="(580,270)"/>
+    <wire from="(540,370)" to="(540,410)"/>
+    <wire from="(540,410)" to="(580,410)"/>
+    <wire from="(90,340)" to="(210,340)"/>
   </circuit>
 </project>

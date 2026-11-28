@@ -62,32 +62,42 @@
       <a name="appearance" val="classic"/>
       <a name="label" val="D"/>
     </comp>
+    <comp lib="0" loc="(380,550)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="north"/>
+      <a name="label" val="CLR"/>
+    </comp>
     <comp lib="0" loc="(580,270)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
-      <a name="label" val="NOT_Q"/>
+      <a name="label" val="Q"/>
       <a name="type" val="output"/>
     </comp>
     <comp lib="0" loc="(580,410)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
-      <a name="label" val="Q"/>
+      <a name="label" val="NOT_Q"/>
       <a name="type" val="output"/>
     </comp>
     <comp lib="0" loc="(90,340)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="label" val="E"/>
     </comp>
-    <comp lib="1" loc="(170,200)" name="NOT Gate"/>
+    <comp lib="1" loc="(170,480)" name="NOT Gate"/>
     <comp lib="1" loc="(330,220)" name="NAND Gate"/>
     <comp lib="1" loc="(330,460)" name="NAND Gate"/>
+    <comp lib="1" loc="(380,490)" name="NOT Gate">
+      <a name="facing" val="north"/>
+    </comp>
     <comp lib="1" loc="(460,270)" name="NAND Gate"/>
-    <comp lib="1" loc="(460,410)" name="NAND Gate"/>
+    <comp lib="1" loc="(460,410)" name="NAND Gate">
+      <a name="inputs" val="3"/>
+    </comp>
     <wire from="(100,200)" to="(120,200)"/>
     <wire from="(120,200)" to="(120,480)"/>
-    <wire from="(120,200)" to="(140,200)"/>
-    <wire from="(120,480)" to="(270,480)"/>
-    <wire from="(170,200)" to="(270,200)"/>
+    <wire from="(120,200)" to="(270,200)"/>
+    <wire from="(120,480)" to="(140,480)"/>
+    <wire from="(170,480)" to="(270,480)"/>
     <wire from="(210,240)" to="(210,340)"/>
     <wire from="(210,240)" to="(270,240)"/>
     <wire from="(210,340)" to="(210,440)"/>
@@ -104,6 +114,9 @@
     <wire from="(380,290)" to="(380,370)"/>
     <wire from="(380,290)" to="(400,290)"/>
     <wire from="(380,370)" to="(540,370)"/>
+    <wire from="(380,410)" to="(380,490)"/>
+    <wire from="(380,410)" to="(400,410)"/>
+    <wire from="(380,520)" to="(380,550)"/>
     <wire from="(460,270)" to="(530,270)"/>
     <wire from="(460,410)" to="(540,410)"/>
     <wire from="(530,270)" to="(530,310)"/>
