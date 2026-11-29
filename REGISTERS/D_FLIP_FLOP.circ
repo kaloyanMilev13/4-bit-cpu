@@ -58,10 +58,6 @@
     <a name="circuit" val="D_FLIP_FLOP"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
-    <comp lib="0" loc="(120,480)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="label" val="E"/>
-    </comp>
     <comp lib="0" loc="(1480,500)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
@@ -72,44 +68,50 @@
       <a name="appearance" val="classic"/>
       <a name="label" val="D"/>
     </comp>
-    <comp lib="0" loc="(610,760)" name="Pin">
+    <comp lib="0" loc="(200,540)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="E"/>
+    </comp>
+    <comp lib="0" loc="(610,790)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="north"/>
       <a name="label" val="CLK"/>
     </comp>
-    <comp lib="0" loc="(720,760)" name="Pin">
+    <comp lib="0" loc="(720,740)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="north"/>
       <a name="label" val="CLR"/>
     </comp>
-    <comp lib="1" loc="(1020,520)" name="NOT Gate"/>
+    <comp lib="1" loc="(700,520)" name="NOT Gate"/>
     <comp loc="(1310,500)" name="D_LATCH"/>
     <comp loc="(530,440)" name="MUX_2to1"/>
     <comp loc="(940,500)" name="D_LATCH"/>
-    <wire from="(1020,520)" to="(1090,520)"/>
     <wire from="(1090,540)" to="(1090,720)"/>
-    <wire from="(120,480)" to="(310,480)"/>
     <wire from="(1310,500)" to="(1360,500)"/>
     <wire from="(1360,370)" to="(1360,500)"/>
     <wire from="(1360,500)" to="(1480,500)"/>
     <wire from="(200,460)" to="(310,460)"/>
+    <wire from="(200,540)" to="(210,540)"/>
+    <wire from="(210,480)" to="(210,540)"/>
+    <wire from="(210,480)" to="(310,480)"/>
     <wire from="(260,370)" to="(1360,370)"/>
     <wire from="(260,370)" to="(260,440)"/>
     <wire from="(260,440)" to="(310,440)"/>
     <wire from="(530,440)" to="(690,440)"/>
-    <wire from="(610,520)" to="(610,760)"/>
+    <wire from="(610,520)" to="(610,790)"/>
     <wire from="(610,520)" to="(640,520)"/>
     <wire from="(640,520)" to="(640,640)"/>
-    <wire from="(640,520)" to="(720,520)"/>
+    <wire from="(640,520)" to="(670,520)"/>
     <wire from="(640,640)" to="(970,640)"/>
     <wire from="(690,440)" to="(690,500)"/>
     <wire from="(690,500)" to="(720,500)"/>
+    <wire from="(700,520)" to="(720,520)"/>
     <wire from="(720,540)" to="(720,720)"/>
     <wire from="(720,720)" to="(1090,720)"/>
-    <wire from="(720,720)" to="(720,760)"/>
+    <wire from="(720,720)" to="(720,740)"/>
     <wire from="(940,500)" to="(1090,500)"/>
+    <wire from="(970,520)" to="(1090,520)"/>
     <wire from="(970,520)" to="(970,640)"/>
-    <wire from="(970,520)" to="(990,520)"/>
   </circuit>
   <circuit name="MUX_2to1">
     <a name="appearance" val="logisim_evolution"/>
