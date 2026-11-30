@@ -68,33 +68,45 @@
     <a name="circuit" val="CIR4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
-    <comp lib="0" loc="(180,640)" name="Pin">
+    <comp lib="0" loc="(1000,760)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="ADDRS8"/>
+      <a name="type" val="output"/>
+      <a name="width" val="8"/>
+    </comp>
+    <comp lib="0" loc="(170,760)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="label" val="IR_WE"/>
     </comp>
-    <comp lib="0" loc="(180,680)" name="Pin">
+    <comp lib="0" loc="(170,800)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="label" val="CLR"/>
     </comp>
-    <comp lib="0" loc="(180,720)" name="Pin">
+    <comp lib="0" loc="(170,840)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="label" val="CLK"/>
     </comp>
     <comp lib="0" loc="(300,130)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="label" val="INSTR_IN"/>
-      <a name="width" val="8"/>
+      <a name="width" val="12"/>
     </comp>
     <comp lib="0" loc="(350,130)" name="Splitter">
       <a name="bit1" val="0"/>
+      <a name="bit10" val="2"/>
+      <a name="bit11" val="2"/>
       <a name="bit2" val="0"/>
       <a name="bit3" val="0"/>
       <a name="bit4" val="1"/>
       <a name="bit5" val="1"/>
       <a name="bit6" val="1"/>
       <a name="bit7" val="1"/>
+      <a name="bit8" val="2"/>
+      <a name="bit9" val="2"/>
       <a name="facing" val="south"/>
-      <a name="incoming" val="8"/>
+      <a name="fanout" val="3"/>
+      <a name="incoming" val="12"/>
       <a name="spacing" val="4"/>
     </comp>
     <comp lib="0" loc="(890,470)" name="Splitter">
@@ -112,21 +124,33 @@
       <a name="type" val="output"/>
       <a name="width" val="4"/>
     </comp>
+    <comp lib="0" loc="(960,760)" name="Splitter">
+      <a name="bit1" val="0"/>
+      <a name="bit2" val="0"/>
+      <a name="bit3" val="0"/>
+      <a name="bit4" val="1"/>
+      <a name="bit5" val="1"/>
+      <a name="bit6" val="1"/>
+      <a name="bit7" val="1"/>
+      <a name="facing" val="west"/>
+      <a name="incoming" val="8"/>
+      <a name="spacing" val="2"/>
+    </comp>
     <comp lib="0" loc="(980,480)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
-      <a name="label" val="RB"/>
+      <a name="label" val="RS"/>
       <a name="type" val="output"/>
       <a name="width" val="2"/>
     </comp>
-    <comp lib="0" loc="(990,510)" name="Pin">
+    <comp lib="0" loc="(980,510)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
-      <a name="label" val="RD_RA"/>
+      <a name="label" val="RD"/>
       <a name="type" val="output"/>
       <a name="width" val="2"/>
     </comp>
-    <comp lib="0" loc="(990,570)" name="Pin">
+    <comp lib="0" loc="(980,620)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
       <a name="label" val="IMM4"/>
@@ -135,33 +159,47 @@
     </comp>
     <comp loc="(810,310)" name="D_RGSTR_4bit"/>
     <comp loc="(810,470)" name="D_RGSTR_4bit"/>
-    <wire from="(180,640)" to="(260,640)"/>
-    <wire from="(180,680)" to="(280,680)"/>
-    <wire from="(180,720)" to="(300,720)"/>
+    <comp loc="(810,620)" name="D_RGSTR_4bit"/>
+    <wire from="(170,760)" to="(260,760)"/>
+    <wire from="(170,800)" to="(280,800)"/>
+    <wire from="(170,840)" to="(300,840)"/>
     <wire from="(260,330)" to="(260,490)"/>
     <wire from="(260,330)" to="(590,330)"/>
     <wire from="(260,490)" to="(260,640)"/>
     <wire from="(260,490)" to="(590,490)"/>
+    <wire from="(260,640)" to="(260,760)"/>
+    <wire from="(260,640)" to="(590,640)"/>
     <wire from="(280,350)" to="(280,510)"/>
     <wire from="(280,350)" to="(590,350)"/>
-    <wire from="(280,510)" to="(280,680)"/>
+    <wire from="(280,510)" to="(280,660)"/>
     <wire from="(280,510)" to="(590,510)"/>
+    <wire from="(280,660)" to="(280,800)"/>
+    <wire from="(280,660)" to="(590,660)"/>
     <wire from="(300,130)" to="(350,130)"/>
     <wire from="(300,370)" to="(300,530)"/>
     <wire from="(300,370)" to="(590,370)"/>
-    <wire from="(300,530)" to="(300,720)"/>
+    <wire from="(300,530)" to="(300,680)"/>
     <wire from="(300,530)" to="(590,530)"/>
+    <wire from="(300,680)" to="(300,840)"/>
+    <wire from="(300,680)" to="(590,680)"/>
     <wire from="(360,150)" to="(360,310)"/>
     <wire from="(360,310)" to="(590,310)"/>
     <wire from="(400,150)" to="(400,470)"/>
     <wire from="(400,470)" to="(590,470)"/>
+    <wire from="(440,150)" to="(440,620)"/>
+    <wire from="(440,620)" to="(590,620)"/>
     <wire from="(810,310)" to="(910,310)"/>
-    <wire from="(810,470)" to="(850,470)"/>
-    <wire from="(850,470)" to="(850,570)"/>
-    <wire from="(850,470)" to="(890,470)"/>
-    <wire from="(850,570)" to="(990,570)"/>
+    <wire from="(810,470)" to="(860,470)"/>
+    <wire from="(810,620)" to="(830,620)"/>
+    <wire from="(830,620)" to="(830,770)"/>
+    <wire from="(830,620)" to="(980,620)"/>
+    <wire from="(830,770)" to="(940,770)"/>
+    <wire from="(860,470)" to="(860,790)"/>
+    <wire from="(860,470)" to="(890,470)"/>
+    <wire from="(860,790)" to="(940,790)"/>
     <wire from="(910,480)" to="(980,480)"/>
-    <wire from="(910,510)" to="(990,510)"/>
+    <wire from="(910,510)" to="(980,510)"/>
+    <wire from="(960,760)" to="(1000,760)"/>
   </circuit>
   <circuit name="D_LATCH">
     <a name="appearance" val="logisim_evolution"/>
