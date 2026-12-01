@@ -23,7 +23,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="ALU_COMP"/>
+  <main name="ALU_COMPARE_SHIFT__ALU_COMP"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -57,9 +57,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="ALU_COMP">
+  <circuit name="ALU_COMPARE_SHIFT__ALU_COMP">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="ALU_COMP"/>
+    <a name="circuit" val="ALU_COMPARE_SHIFT__ALU_COMP"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(120,330)" name="Pin">
@@ -102,8 +102,8 @@
       <a name="type" val="output"/>
       <a name="width" val="4"/>
     </comp>
-    <comp loc="(540,270)" name="SHIFT_LR"/>
-    <comp loc="(540,380)" name="COMP4"/>
+    <comp loc="(540,270)" name="ALU_COMPARE_SHIFT__SHIFT_LR"/>
+    <comp loc="(540,380)" name="ALU_COMPARE_SHIFT__COMP4"/>
     <wire from="(120,330)" to="(290,330)"/>
     <wire from="(120,420)" to="(320,420)"/>
     <wire from="(120,460)" to="(260,460)"/>
@@ -125,9 +125,9 @@
     <wire from="(540,270)" to="(600,270)"/>
     <wire from="(540,380)" to="(600,380)"/>
   </circuit>
-  <circuit name="COMP4">
+  <circuit name="ALU_COMPARE_SHIFT__COMP4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="COMP4"/>
+    <a name="circuit" val="ALU_COMPARE_SHIFT__COMP4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(250,1380)" name="Pin">
@@ -443,9 +443,9 @@
     <wire from="(950,1050)" to="(1110,1050)"/>
     <wire from="(950,1050)" to="(950,1210)"/>
   </circuit>
-  <circuit name="MUX_2to1_4bit">
+  <circuit name="ALU_COMPARE_SHIFT__MUX_2to1_4bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1_4bit"/>
+    <a name="circuit" val="ALU_COMPARE_SHIFT__MUX_2to1_4bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1040,570)" name="Splitter">
@@ -583,9 +583,9 @@
     <wire from="(940,370)" to="(940,580)"/>
     <wire from="(940,580)" to="(1020,580)"/>
   </circuit>
-  <circuit name="SHIFT_LR">
+  <circuit name="ALU_COMPARE_SHIFT__SHIFT_LR">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="SHIFT_LR"/>
+    <a name="circuit" val="ALU_COMPARE_SHIFT__SHIFT_LR"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1060,840)" name="Pin">
@@ -639,7 +639,7 @@
       <a name="incoming" val="4"/>
       <a name="spacing" val="4"/>
     </comp>
-    <comp loc="(980,840)" name="MUX_2to1_4bit"/>
+    <comp loc="(980,840)" name="ALU_COMPARE_SHIFT__MUX_2to1_4bit"/>
     <wire from="(100,380)" to="(100,840)"/>
     <wire from="(100,380)" to="(310,380)"/>
     <wire from="(100,840)" to="(760,840)"/>

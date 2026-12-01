@@ -19,7 +19,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="PROG_ROM"/>
+  <main name="ROM_PRGR"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -53,9 +53,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="PROG_ROM">
+  <circuit name="ROM_PRGR">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="PROG_ROM"/>
+    <a name="circuit" val="ROM_PRGR"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(300,320)" name="Pin">

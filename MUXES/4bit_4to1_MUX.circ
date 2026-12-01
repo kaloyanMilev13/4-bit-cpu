@@ -19,7 +19,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="main"/>
+  <main name="C_4bit_4to1_MUX__main"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -53,9 +53,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="main">
+  <circuit name="C_4bit_4to1_MUX__main">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="main"/>
+    <a name="circuit" val="C_4bit_4to1_MUX__main"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1330,400)" name="Pin">
@@ -93,9 +93,9 @@
     <comp lib="0" loc="(820,170)" name="Splitter">
       <a name="facing" val="south"/>
     </comp>
-    <comp loc="(1230,400)" name="MUX_2to1_4bit"/>
-    <comp loc="(840,360)" name="MUX_2to1_4bit"/>
-    <comp loc="(840,490)" name="MUX_2to1_4bit"/>
+    <comp loc="(1230,400)" name="C_4bit_4to1_MUX__MUX_2to1_4bit"/>
+    <comp loc="(840,360)" name="C_4bit_4to1_MUX__MUX_2to1_4bit"/>
+    <comp loc="(840,490)" name="C_4bit_4to1_MUX__MUX_2to1_4bit"/>
     <wire from="(1010,200)" to="(1010,400)"/>
     <wire from="(1230,400)" to="(1330,400)"/>
     <wire from="(170,220)" to="(190,220)"/>
@@ -127,9 +127,9 @@
     <wire from="(970,440)" to="(1010,440)"/>
     <wire from="(970,440)" to="(970,490)"/>
   </circuit>
-  <circuit name="MUX_2to1_4bit">
+  <circuit name="C_4bit_4to1_MUX__MUX_2to1_4bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1_4bit"/>
+    <a name="circuit" val="C_4bit_4to1_MUX__MUX_2to1_4bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1040,570)" name="Splitter">

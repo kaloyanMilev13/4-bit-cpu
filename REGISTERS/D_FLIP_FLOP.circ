@@ -19,7 +19,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="D_FLIP_FLOP"/>
+  <main name="D_FLIP_FLOP__D_FLIP_FLOP"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -53,9 +53,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="D_FLIP_FLOP">
+  <circuit name="D_FLIP_FLOP__D_FLIP_FLOP">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="D_FLIP_FLOP"/>
+    <a name="circuit" val="D_FLIP_FLOP__D_FLIP_FLOP"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1480,500)" name="Pin">
@@ -83,9 +83,9 @@
       <a name="label" val="CLR"/>
     </comp>
     <comp lib="1" loc="(700,520)" name="NOT Gate"/>
-    <comp loc="(1310,500)" name="D_LATCH"/>
-    <comp loc="(530,440)" name="MUX_2to1"/>
-    <comp loc="(940,500)" name="D_LATCH"/>
+    <comp loc="(1310,500)" name="D_FLIP_FLOP__D_LATCH"/>
+    <comp loc="(530,440)" name="D_FLIP_FLOP__MUX_2to1"/>
+    <comp loc="(940,500)" name="D_FLIP_FLOP__D_LATCH"/>
     <wire from="(1090,540)" to="(1090,720)"/>
     <wire from="(1310,500)" to="(1360,500)"/>
     <wire from="(1360,370)" to="(1360,500)"/>
@@ -113,9 +113,9 @@
     <wire from="(970,520)" to="(1090,520)"/>
     <wire from="(970,520)" to="(970,640)"/>
   </circuit>
-  <circuit name="MUX_2to1">
+  <circuit name="D_FLIP_FLOP__MUX_2to1">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1"/>
+    <a name="circuit" val="D_FLIP_FLOP__MUX_2to1"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(100,200)" name="Pin">
@@ -155,9 +155,9 @@
     <wire from="(330,300)" to="(360,300)"/>
     <wire from="(410,280)" to="(520,280)"/>
   </circuit>
-  <circuit name="D_LATCH">
+  <circuit name="D_FLIP_FLOP__D_LATCH">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="D_LATCH"/>
+    <a name="circuit" val="D_FLIP_FLOP__D_LATCH"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(100,200)" name="Pin">

@@ -61,9 +61,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="MUX_2to1_4bit">
+  <circuit name="ALU_HAL__MUX_2to1_4bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1_4bit"/>
+    <a name="circuit" val="ALU_HAL__MUX_2to1_4bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1040,570)" name="Splitter">
@@ -201,9 +201,9 @@
     <wire from="(940,370)" to="(940,580)"/>
     <wire from="(940,580)" to="(1020,580)"/>
   </circuit>
-  <circuit name="MUX_4to1_4bit">
+  <circuit name="ALU_HAL__MUX_4to1_4bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_4to1_4bit"/>
+    <a name="circuit" val="ALU_HAL__MUX_4to1_4bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1330,400)" name="Pin">
@@ -241,9 +241,9 @@
     <comp lib="0" loc="(820,170)" name="Splitter">
       <a name="facing" val="south"/>
     </comp>
-    <comp loc="(1230,400)" name="MUX_2to1_4bit"/>
-    <comp loc="(840,360)" name="MUX_2to1_4bit"/>
-    <comp loc="(840,490)" name="MUX_2to1_4bit"/>
+    <comp loc="(1230,400)" name="ALU_HAL__MUX_2to1_4bit"/>
+    <comp loc="(840,360)" name="ALU_HAL__MUX_2to1_4bit"/>
+    <comp loc="(840,490)" name="ALU_HAL__MUX_2to1_4bit"/>
     <wire from="(1010,200)" to="(1010,400)"/>
     <wire from="(1230,400)" to="(1330,400)"/>
     <wire from="(170,220)" to="(190,220)"/>
@@ -275,9 +275,9 @@
     <wire from="(970,440)" to="(1010,440)"/>
     <wire from="(970,440)" to="(970,490)"/>
   </circuit>
-  <circuit name="MUX_16to1_4">
+  <circuit name="ALU_HAL__MUX_16to1_4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_16to1_4"/>
+    <a name="circuit" val="ALU_HAL__MUX_16to1_4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(100,190)" name="Splitter">
@@ -385,11 +385,11 @@
       <a name="label" val="S"/>
       <a name="width" val="4"/>
     </comp>
-    <comp loc="(1010,210)" name="MUX_4to1_4bit"/>
-    <comp loc="(1010,390)" name="MUX_4to1_4bit"/>
-    <comp loc="(1010,560)" name="MUX_4to1_4bit"/>
-    <comp loc="(1010,730)" name="MUX_4to1_4bit"/>
-    <comp loc="(1410,470)" name="MUX_4to1_4bit"/>
+    <comp loc="(1010,210)" name="ALU_HAL__MUX_4to1_4bit"/>
+    <comp loc="(1010,390)" name="ALU_HAL__MUX_4to1_4bit"/>
+    <comp loc="(1010,560)" name="ALU_HAL__MUX_4to1_4bit"/>
+    <comp loc="(1010,730)" name="ALU_HAL__MUX_4to1_4bit"/>
+    <comp loc="(1410,470)" name="ALU_HAL__MUX_4to1_4bit"/>
     <wire from="(100,60)" to="(100,190)"/>
     <wire from="(1010,210)" to="(1160,210)"/>
     <wire from="(1010,390)" to="(1140,390)"/>
@@ -444,9 +444,9 @@
     <wire from="(790,200)" to="(790,210)"/>
     <wire from="(90,60)" to="(100,60)"/>
   </circuit>
-  <circuit name="ADDER4">
+  <circuit name="ALU_HAL__ADDER4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="ADDER4"/>
+    <a name="circuit" val="ALU_HAL__ADDER4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(340,2050)" name="Pin">
@@ -658,9 +658,9 @@
     <wire from="(990,1570)" to="(990,1660)"/>
     <wire from="(990,1660)" to="(1090,1660)"/>
   </circuit>
-  <circuit name="SUB4">
+  <circuit name="ALU_HAL__SUB4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="SUB4"/>
+    <a name="circuit" val="ALU_HAL__SUB4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(510,2250)" name="Pin">
@@ -932,9 +932,9 @@
     <wire from="(920,2010)" to="(2510,2010)"/>
     <wire from="(920,2010)" to="(920,2040)"/>
   </circuit>
-  <circuit name="INC4">
+  <circuit name="ALU_HAL__INC4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="INC4"/>
+    <a name="circuit" val="ALU_HAL__INC4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(340,2050)" name="Pin">
@@ -1149,9 +1149,9 @@
     <wire from="(990,1570)" to="(990,1660)"/>
     <wire from="(990,1660)" to="(1090,1660)"/>
   </circuit>
-  <circuit name="DEC4">
+  <circuit name="ALU_HAL__DEC4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="DEC4"/>
+    <a name="circuit" val="ALU_HAL__DEC4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(510,2260)" name="Pin">
@@ -1421,9 +1421,9 @@
     <wire from="(920,2010)" to="(2510,2010)"/>
     <wire from="(920,2010)" to="(920,2040)"/>
   </circuit>
-  <circuit name="ALU_ARITH4">
+  <circuit name="ALU_HAL__ALU_ARITH4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="ALU_ARITH4"/>
+    <a name="circuit" val="ALU_HAL__ALU_ARITH4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(650,200)" name="Pin">
@@ -1496,10 +1496,10 @@
       <a name="label" val="B"/>
       <a name="width" val="4"/>
     </comp>
-    <comp loc="(470,200)" name="ADDER4"/>
-    <comp loc="(470,320)" name="SUB4"/>
-    <comp loc="(470,450)" name="INC4"/>
-    <comp loc="(470,550)" name="DEC4"/>
+    <comp loc="(470,200)" name="ALU_HAL__ADDER4"/>
+    <comp loc="(470,320)" name="ALU_HAL__SUB4"/>
+    <comp loc="(470,450)" name="ALU_HAL__INC4"/>
+    <comp loc="(470,550)" name="ALU_HAL__DEC4"/>
     <wire from="(110,240)" to="(110,470)"/>
     <wire from="(110,240)" to="(250,240)"/>
     <wire from="(110,470)" to="(250,470)"/>
@@ -1539,9 +1539,9 @@
     <wire from="(90,360)" to="(90,570)"/>
     <wire from="(90,570)" to="(250,570)"/>
   </circuit>
-  <circuit name="NOT4">
+  <circuit name="ALU_HAL__NOT4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="NOT4"/>
+    <a name="circuit" val="ALU_HAL__NOT4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(180,630)" name="Pin">
@@ -1596,9 +1596,9 @@
     <wire from="(850,410)" to="(960,410)"/>
     <wire from="(960,410)" to="(960,790)"/>
   </circuit>
-  <circuit name="OR4">
+  <circuit name="ALU_HAL__OR4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="OR4"/>
+    <a name="circuit" val="ALU_HAL__OR4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(180,630)" name="Pin">
@@ -1678,9 +1678,9 @@
     <wire from="(870,420)" to="(960,420)"/>
     <wire from="(960,420)" to="(960,790)"/>
   </circuit>
-  <circuit name="NOR4">
+  <circuit name="ALU_HAL__NOR4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="NOR4"/>
+    <a name="circuit" val="ALU_HAL__NOR4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(180,630)" name="Pin">
@@ -1760,9 +1760,9 @@
     <wire from="(880,420)" to="(960,420)"/>
     <wire from="(960,420)" to="(960,790)"/>
   </circuit>
-  <circuit name="AND4">
+  <circuit name="ALU_HAL__AND4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="AND4"/>
+    <a name="circuit" val="ALU_HAL__AND4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(290,1420)" name="Pin">
@@ -1844,9 +1844,9 @@
     <wire from="(940,860)" to="(990,860)"/>
     <wire from="(980,970)" to="(980,1380)"/>
   </circuit>
-  <circuit name="NAND4">
+  <circuit name="ALU_HAL__NAND4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="NAND4"/>
+    <a name="circuit" val="ALU_HAL__NAND4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(180,630)" name="Pin">
@@ -1926,9 +1926,9 @@
     <wire from="(880,420)" to="(960,420)"/>
     <wire from="(960,420)" to="(960,790)"/>
   </circuit>
-  <circuit name="XOR4">
+  <circuit name="ALU_HAL__XOR4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="XOR4"/>
+    <a name="circuit" val="ALU_HAL__XOR4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(180,630)" name="Pin">
@@ -2008,9 +2008,9 @@
     <wire from="(880,420)" to="(960,420)"/>
     <wire from="(960,420)" to="(960,790)"/>
   </circuit>
-  <circuit name="ALU_LOGIC4">
+  <circuit name="ALU_HAL__ALU_LOGIC4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="ALU_LOGIC4"/>
+    <a name="circuit" val="ALU_HAL__ALU_LOGIC4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(120,280)" name="Pin">
@@ -2058,11 +2058,11 @@
       <a name="type" val="output"/>
       <a name="width" val="4"/>
     </comp>
-    <comp loc="(640,280)" name="NOT4"/>
-    <comp loc="(640,350)" name="OR4"/>
-    <comp loc="(640,440)" name="AND4"/>
-    <comp loc="(640,530)" name="NAND4"/>
-    <comp loc="(640,620)" name="XOR4"/>
+    <comp loc="(640,280)" name="ALU_HAL__NOT4"/>
+    <comp loc="(640,350)" name="ALU_HAL__OR4"/>
+    <comp loc="(640,440)" name="ALU_HAL__AND4"/>
+    <comp loc="(640,530)" name="ALU_HAL__NAND4"/>
+    <comp loc="(640,620)" name="ALU_HAL__XOR4"/>
     <wire from="(120,280)" to="(320,280)"/>
     <wire from="(120,330)" to="(290,330)"/>
     <wire from="(290,330)" to="(290,370)"/>
@@ -2088,9 +2088,9 @@
     <wire from="(640,530)" to="(730,530)"/>
     <wire from="(640,620)" to="(730,620)"/>
   </circuit>
-  <circuit name="SHIFT_LR">
+  <circuit name="ALU_HAL__SHIFT_LR">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="SHIFT_LR"/>
+    <a name="circuit" val="ALU_HAL__SHIFT_LR"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(230,550)" name="Splitter">
@@ -2168,9 +2168,9 @@
     <wire from="(680,530)" to="(730,530)"/>
     <wire from="(730,470)" to="(730,530)"/>
   </circuit>
-  <circuit name="COMP4">
+  <circuit name="ALU_HAL__COMP4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="COMP4"/>
+    <a name="circuit" val="ALU_HAL__COMP4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(250,1380)" name="Pin">
@@ -2486,9 +2486,9 @@
     <wire from="(950,1050)" to="(1110,1050)"/>
     <wire from="(950,1050)" to="(950,1210)"/>
   </circuit>
-  <circuit name="ALU_COMP_SHIFT">
+  <circuit name="ALU_HAL__ALU_COMP_SHIFT">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="ALU_COMP_SHIFT"/>
+    <a name="circuit" val="ALU_HAL__ALU_COMP_SHIFT"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(120,420)" name="Pin">
@@ -2534,8 +2534,8 @@
       <a name="type" val="output"/>
       <a name="width" val="4"/>
     </comp>
-    <comp loc="(540,270)" name="SHIFT_LR"/>
-    <comp loc="(540,380)" name="COMP4"/>
+    <comp loc="(540,270)" name="ALU_HAL__SHIFT_LR"/>
+    <comp loc="(540,380)" name="ALU_HAL__COMP4"/>
     <wire from="(120,420)" to="(320,420)"/>
     <wire from="(120,460)" to="(260,460)"/>
     <wire from="(120,500)" to="(280,500)"/>
@@ -2667,13 +2667,13 @@
     <comp lib="1" loc="(2320,1130)" name="NOR Gate">
       <a name="inputs" val="4"/>
     </comp>
-    <comp loc="(1220,1290)" name="ALU_ARITH4"/>
-    <comp loc="(1220,1520)" name="ALU_LOGIC4"/>
-    <comp loc="(1220,1710)" name="ALU_COMP_SHIFT"/>
-    <comp loc="(1870,1350)" name="MUX_16to1_4"/>
-    <comp loc="(2390,750)" name="OVRFLW"/>
-    <comp loc="(2730,220)" name="MUX_16to1_1bit"/>
-    <comp loc="(2730,610)" name="MUX_16to1_1bit"/>
+    <comp loc="(1220,1290)" name="ALU_HAL__ALU_ARITH4"/>
+    <comp loc="(1220,1520)" name="ALU_HAL__ALU_LOGIC4"/>
+    <comp loc="(1220,1710)" name="ALU_HAL__ALU_COMP_SHIFT"/>
+    <comp loc="(1870,1350)" name="ALU_HAL__MUX_16to1_4"/>
+    <comp loc="(2390,750)" name="ALU_HAL__OVRFLW"/>
+    <comp loc="(2730,220)" name="ALU_HAL__MUX_16to1_1bit"/>
+    <comp loc="(2730,610)" name="ALU_HAL__MUX_16to1_1bit"/>
     <wire from="(110,1200)" to="(970,1200)"/>
     <wire from="(110,1290)" to="(140,1290)"/>
     <wire from="(110,1330)" to="(190,1330)"/>
@@ -2895,9 +2895,9 @@
     <wire from="(970,490)" to="(2440,490)"/>
     <wire from="(970,490)" to="(970,1200)"/>
   </circuit>
-  <circuit name="MUX_2to1_4bit_1">
+  <circuit name="ALU_HAL__MUX_2to1_4bit_1">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1_4bit_1"/>
+    <a name="circuit" val="ALU_HAL__MUX_2to1_4bit_1"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1040,570)" name="Splitter">
@@ -3035,9 +3035,9 @@
     <wire from="(940,370)" to="(940,580)"/>
     <wire from="(940,580)" to="(1020,580)"/>
   </circuit>
-  <circuit name="MUX_2to1_4bit_2">
+  <circuit name="ALU_HAL__MUX_2to1_4bit_2">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1_4bit_2"/>
+    <a name="circuit" val="ALU_HAL__MUX_2to1_4bit_2"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1040,570)" name="Splitter">
@@ -3175,9 +3175,9 @@
     <wire from="(940,370)" to="(940,580)"/>
     <wire from="(940,580)" to="(1020,580)"/>
   </circuit>
-  <circuit name="MUX_4to1_4bit_1">
+  <circuit name="ALU_HAL__MUX_4to1_4bit_1">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_4to1_4bit_1"/>
+    <a name="circuit" val="ALU_HAL__MUX_4to1_4bit_1"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1330,400)" name="Pin">
@@ -3215,9 +3215,9 @@
     <comp lib="0" loc="(820,170)" name="Splitter">
       <a name="facing" val="south"/>
     </comp>
-    <comp loc="(1230,400)" name="MUX_2to1_4bit"/>
-    <comp loc="(840,360)" name="MUX_2to1_4bit"/>
-    <comp loc="(840,490)" name="MUX_2to1_4bit"/>
+    <comp loc="(1230,400)" name="ALU_HAL__MUX_2to1_4bit"/>
+    <comp loc="(840,360)" name="ALU_HAL__MUX_2to1_4bit"/>
+    <comp loc="(840,490)" name="ALU_HAL__MUX_2to1_4bit"/>
     <wire from="(1010,200)" to="(1010,400)"/>
     <wire from="(1230,400)" to="(1330,400)"/>
     <wire from="(170,220)" to="(190,220)"/>
@@ -3249,9 +3249,9 @@
     <wire from="(970,440)" to="(1010,440)"/>
     <wire from="(970,440)" to="(970,490)"/>
   </circuit>
-  <circuit name="MUX_2to1_1bit">
+  <circuit name="ALU_HAL__MUX_2to1_1bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1_1bit"/>
+    <a name="circuit" val="ALU_HAL__MUX_2to1_1bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(100,200)" name="Pin">
@@ -3291,9 +3291,9 @@
     <wire from="(330,300)" to="(360,300)"/>
     <wire from="(410,280)" to="(520,280)"/>
   </circuit>
-  <circuit name="MUX_2to1">
+  <circuit name="ALU_HAL__MUX_2to1">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1"/>
+    <a name="circuit" val="ALU_HAL__MUX_2to1"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(100,200)" name="Pin">
@@ -3333,9 +3333,9 @@
     <wire from="(330,300)" to="(360,300)"/>
     <wire from="(410,280)" to="(520,280)"/>
   </circuit>
-  <circuit name="MUX_4to1_1bit">
+  <circuit name="ALU_HAL__MUX_4to1_1bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_4to1_1bit"/>
+    <a name="circuit" val="ALU_HAL__MUX_4to1_1bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(110,170)" name="Pin">
@@ -3367,9 +3367,9 @@
       <a name="facing" val="west"/>
       <a name="type" val="output"/>
     </comp>
-    <comp loc="(490,290)" name="MUX_2to1"/>
-    <comp loc="(490,420)" name="MUX_2to1"/>
-    <comp loc="(820,350)" name="MUX_2to1"/>
+    <comp loc="(490,290)" name="ALU_HAL__MUX_2to1"/>
+    <comp loc="(490,420)" name="ALU_HAL__MUX_2to1"/>
+    <comp loc="(820,350)" name="ALU_HAL__MUX_2to1"/>
     <wire from="(110,170)" to="(140,170)"/>
     <wire from="(150,190)" to="(150,240)"/>
     <wire from="(150,240)" to="(580,240)"/>
@@ -3393,9 +3393,9 @@
     <wire from="(70,470)" to="(220,470)"/>
     <wire from="(820,350)" to="(910,350)"/>
   </circuit>
-  <circuit name="MUX_2to1_1">
+  <circuit name="ALU_HAL__MUX_2to1_1">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1_1"/>
+    <a name="circuit" val="ALU_HAL__MUX_2to1_1"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="clabel" val="MUX_2:1"/>
     <a name="clabelup" val="north"/>
@@ -3437,9 +3437,9 @@
     <wire from="(330,300)" to="(360,300)"/>
     <wire from="(410,280)" to="(520,280)"/>
   </circuit>
-  <circuit name="MUX_4to1">
+  <circuit name="ALU_HAL__MUX_4to1">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_4to1"/>
+    <a name="circuit" val="ALU_HAL__MUX_4to1"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(130,100)" name="Pin">
@@ -3478,9 +3478,9 @@
       <a name="facing" val="south"/>
       <a name="label" val="L_3"/>
     </comp>
-    <comp loc="(410,220)" name="MUX_2to1"/>
-    <comp loc="(410,330)" name="MUX_2to1"/>
-    <comp loc="(760,260)" name="MUX_2to1"/>
+    <comp loc="(410,220)" name="ALU_HAL__MUX_2to1"/>
+    <comp loc="(410,330)" name="ALU_HAL__MUX_2to1"/>
+    <comp loc="(760,260)" name="ALU_HAL__MUX_2to1"/>
     <wire from="(130,100)" to="(130,240)"/>
     <wire from="(130,240)" to="(190,240)"/>
     <wire from="(130,260)" to="(130,370)"/>
@@ -3502,9 +3502,9 @@
     <wire from="(90,170)" to="(90,350)"/>
     <wire from="(90,350)" to="(190,350)"/>
   </circuit>
-  <circuit name="MUX_16to1_1bit">
+  <circuit name="ALU_HAL__MUX_16to1_1bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_16to1_1bit"/>
+    <a name="circuit" val="ALU_HAL__MUX_16to1_1bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1750,570)" name="Pin">
@@ -3587,11 +3587,11 @@
       <a name="incoming" val="4"/>
       <a name="spacing" val="2"/>
     </comp>
-    <comp loc="(1110,310)" name="MUX_4to1"/>
-    <comp loc="(1110,490)" name="MUX_4to1"/>
-    <comp loc="(1110,670)" name="MUX_4to1"/>
-    <comp loc="(1110,850)" name="MUX_4to1"/>
-    <comp loc="(1690,570)" name="MUX_4to1"/>
+    <comp loc="(1110,310)" name="ALU_HAL__MUX_4to1"/>
+    <comp loc="(1110,490)" name="ALU_HAL__MUX_4to1"/>
+    <comp loc="(1110,670)" name="ALU_HAL__MUX_4to1"/>
+    <comp loc="(1110,850)" name="ALU_HAL__MUX_4to1"/>
+    <comp loc="(1690,570)" name="ALU_HAL__MUX_4to1"/>
     <wire from="(1110,310)" to="(1270,310)"/>
     <wire from="(1110,490)" to="(1240,490)"/>
     <wire from="(1110,670)" to="(1240,670)"/>
@@ -3650,9 +3650,9 @@
     <wire from="(780,950)" to="(780,1090)"/>
     <wire from="(780,950)" to="(890,950)"/>
   </circuit>
-  <circuit name="OVRFLW">
+  <circuit name="ALU_HAL__OVRFLW">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="OVRFLW"/>
+    <a name="circuit" val="ALU_HAL__OVRFLW"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(110,220)" name="Splitter">

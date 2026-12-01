@@ -19,7 +19,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="ALU_ARITH4"/>
+  <main name="ALU_ARITHMETIC__ALU_ARITH4"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -53,9 +53,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="ALU_ARITH4">
+  <circuit name="ALU_ARITHMETIC__ALU_ARITH4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="ALU_ARITH4"/>
+    <a name="circuit" val="ALU_ARITHMETIC__ALU_ARITH4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(650,200)" name="Pin">
@@ -127,10 +127,10 @@
       <a name="label" val="B"/>
       <a name="width" val="4"/>
     </comp>
-    <comp loc="(470,200)" name="ADDER4"/>
-    <comp loc="(470,320)" name="SUB4"/>
-    <comp loc="(470,450)" name="INC4"/>
-    <comp loc="(470,550)" name="DEC4"/>
+    <comp loc="(470,200)" name="ALU_ARITHMETIC__ADDER4"/>
+    <comp loc="(470,320)" name="ALU_ARITHMETIC__SUB4"/>
+    <comp loc="(470,450)" name="ALU_ARITHMETIC__INC4"/>
+    <comp loc="(470,550)" name="ALU_ARITHMETIC__DEC4"/>
     <wire from="(110,240)" to="(110,470)"/>
     <wire from="(110,240)" to="(250,240)"/>
     <wire from="(110,470)" to="(250,470)"/>
@@ -170,9 +170,9 @@
     <wire from="(90,360)" to="(90,570)"/>
     <wire from="(90,570)" to="(250,570)"/>
   </circuit>
-  <circuit name="ADDER4">
+  <circuit name="ALU_ARITHMETIC__ADDER4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="ADDER4"/>
+    <a name="circuit" val="ALU_ARITHMETIC__ADDER4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(340,2050)" name="Pin">
@@ -384,9 +384,9 @@
     <wire from="(990,1570)" to="(990,1660)"/>
     <wire from="(990,1660)" to="(1090,1660)"/>
   </circuit>
-  <circuit name="SUB4">
+  <circuit name="ALU_ARITHMETIC__SUB4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="SUB4"/>
+    <a name="circuit" val="ALU_ARITHMETIC__SUB4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(510,2250)" name="Pin">
@@ -658,9 +658,9 @@
     <wire from="(920,2010)" to="(2510,2010)"/>
     <wire from="(920,2010)" to="(920,2040)"/>
   </circuit>
-  <circuit name="INC4">
+  <circuit name="ALU_ARITHMETIC__INC4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="INC4"/>
+    <a name="circuit" val="ALU_ARITHMETIC__INC4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(340,2050)" name="Pin">
@@ -875,9 +875,9 @@
     <wire from="(990,1570)" to="(990,1660)"/>
     <wire from="(990,1660)" to="(1090,1660)"/>
   </circuit>
-  <circuit name="DEC4">
+  <circuit name="ALU_ARITHMETIC__DEC4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="DEC4"/>
+    <a name="circuit" val="ALU_ARITHMETIC__DEC4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(510,2260)" name="Pin">

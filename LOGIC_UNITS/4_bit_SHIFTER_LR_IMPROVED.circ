@@ -19,7 +19,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="SHIFT_LR"/>
+  <main name="C_4_bit_SHIFTER_LR_IMPROVED__SHIFT_LR"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -53,9 +53,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="SHIFT_LR">
+  <circuit name="C_4_bit_SHIFTER_LR_IMPROVED__SHIFT_LR">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="SHIFT_LR"/>
+    <a name="circuit" val="C_4_bit_SHIFTER_LR_IMPROVED__SHIFT_LR"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1060,840)" name="Pin">
@@ -109,7 +109,7 @@
       <a name="incoming" val="4"/>
       <a name="spacing" val="4"/>
     </comp>
-    <comp loc="(980,840)" name="MUX_2to1_4bit"/>
+    <comp loc="(980,840)" name="C_4_bit_SHIFTER_LR_IMPROVED__MUX_2to1_4bit"/>
     <wire from="(100,380)" to="(100,840)"/>
     <wire from="(100,380)" to="(310,380)"/>
     <wire from="(100,840)" to="(760,840)"/>
@@ -137,9 +137,9 @@
     <wire from="(730,470)" to="(730,530)"/>
     <wire from="(980,840)" to="(1060,840)"/>
   </circuit>
-  <circuit name="MUX_2to1_4bit">
+  <circuit name="C_4_bit_SHIFTER_LR_IMPROVED__MUX_2to1_4bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1_4bit"/>
+    <a name="circuit" val="C_4_bit_SHIFTER_LR_IMPROVED__MUX_2to1_4bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1040,570)" name="Splitter">

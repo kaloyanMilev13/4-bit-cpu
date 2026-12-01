@@ -23,7 +23,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="COMP4"/>
+  <main name="C_4_bit_COMPARATOR__COMP4"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -57,9 +57,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="COMP4">
+  <circuit name="C_4_bit_COMPARATOR__COMP4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="COMP4"/>
+    <a name="circuit" val="C_4_bit_COMPARATOR__COMP4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1220,1000)" name="Pin">

@@ -29,7 +29,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="CIR4"/>
+  <main name="INSTR_REG"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -63,9 +63,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="CIR4">
+  <circuit name="INSTR_REG">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="CIR4"/>
+    <a name="circuit" val="INSTR_REG"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1000,760)" name="Pin">
@@ -157,9 +157,9 @@
       <a name="type" val="output"/>
       <a name="width" val="4"/>
     </comp>
-    <comp loc="(810,310)" name="D_RGSTR_4bit"/>
-    <comp loc="(810,470)" name="D_RGSTR_4bit"/>
-    <comp loc="(810,620)" name="D_RGSTR_4bit"/>
+    <comp loc="(810,310)" name="INSTR_REG__D_RGSTR_4bit"/>
+    <comp loc="(810,470)" name="INSTR_REG__D_RGSTR_4bit"/>
+    <comp loc="(810,620)" name="INSTR_REG__D_RGSTR_4bit"/>
     <wire from="(170,760)" to="(260,760)"/>
     <wire from="(170,800)" to="(280,800)"/>
     <wire from="(170,840)" to="(300,840)"/>
@@ -201,9 +201,9 @@
     <wire from="(910,510)" to="(980,510)"/>
     <wire from="(960,760)" to="(1000,760)"/>
   </circuit>
-  <circuit name="D_LATCH">
+  <circuit name="INSTR_REG__D_LATCH">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="D_LATCH"/>
+    <a name="circuit" val="INSTR_REG__D_LATCH"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(100,200)" name="Pin">
@@ -273,9 +273,9 @@
     <wire from="(540,410)" to="(580,410)"/>
     <wire from="(90,340)" to="(210,340)"/>
   </circuit>
-  <circuit name="MUX_2to1">
+  <circuit name="INSTR_REG__MUX_2to1">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1"/>
+    <a name="circuit" val="INSTR_REG__MUX_2to1"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(100,200)" name="Pin">
@@ -315,9 +315,9 @@
     <wire from="(330,300)" to="(360,300)"/>
     <wire from="(410,280)" to="(520,280)"/>
   </circuit>
-  <circuit name="D_FLIP_FLOP">
+  <circuit name="INSTR_REG__D_FLIP_FLOP">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="D_FLIP_FLOP"/>
+    <a name="circuit" val="INSTR_REG__D_FLIP_FLOP"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1480,500)" name="Pin">
@@ -345,9 +345,9 @@
       <a name="label" val="CLR"/>
     </comp>
     <comp lib="1" loc="(690,520)" name="NOT Gate"/>
-    <comp loc="(1310,500)" name="D_LATCH"/>
-    <comp loc="(530,440)" name="MUX_2to1"/>
-    <comp loc="(940,500)" name="D_LATCH"/>
+    <comp loc="(1310,500)" name="INSTR_REG__D_LATCH"/>
+    <comp loc="(530,440)" name="INSTR_REG__MUX_2to1"/>
+    <comp loc="(940,500)" name="INSTR_REG__D_LATCH"/>
     <wire from="(1090,540)" to="(1090,720)"/>
     <wire from="(1310,500)" to="(1360,500)"/>
     <wire from="(1360,370)" to="(1360,500)"/>
@@ -375,9 +375,9 @@
     <wire from="(970,520)" to="(1090,520)"/>
     <wire from="(970,520)" to="(970,640)"/>
   </circuit>
-  <circuit name="D_RGSTR_4bit">
+  <circuit name="INSTR_REG__D_RGSTR_4bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="D_RGSTR_4bit"/>
+    <a name="circuit" val="INSTR_REG__D_RGSTR_4bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(360,370)" name="Pin">
@@ -416,10 +416,10 @@
       <a name="incoming" val="4"/>
       <a name="spacing" val="4"/>
     </comp>
-    <comp loc="(1150,510)" name="D_FLIP_FLOP"/>
-    <comp loc="(1500,510)" name="D_FLIP_FLOP"/>
-    <comp loc="(1850,510)" name="D_FLIP_FLOP"/>
-    <comp loc="(800,510)" name="D_FLIP_FLOP"/>
+    <comp loc="(1150,510)" name="INSTR_REG__D_FLIP_FLOP"/>
+    <comp loc="(1500,510)" name="INSTR_REG__D_FLIP_FLOP"/>
+    <comp loc="(1850,510)" name="INSTR_REG__D_FLIP_FLOP"/>
+    <comp loc="(800,510)" name="INSTR_REG__D_FLIP_FLOP"/>
     <wire from="(1150,510)" to="(1150,930)"/>
     <wire from="(1200,570)" to="(1200,800)"/>
     <wire from="(1200,570)" to="(1280,570)"/>

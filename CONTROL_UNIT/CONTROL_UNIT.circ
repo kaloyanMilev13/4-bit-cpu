@@ -56,9 +56,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="STEP_CNT">
+  <circuit name="CONTROL_UNIT__STEP_CNT">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="STEP_CNT"/>
+    <a name="circuit" val="CONTROL_UNIT__STEP_CNT"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1020,160)" name="Splitter">
@@ -121,7 +121,7 @@
       <a name="enable" val="false"/>
       <a name="select" val="2"/>
     </comp>
-    <comp loc="(630,280)" name="D_RGSTR_4bit"/>
+    <comp loc="(630,280)" name="CONTROL_UNIT__D_RGSTR_4bit"/>
     <wire from="(1020,160)" to="(1070,160)"/>
     <wire from="(1070,140)" to="(1070,160)"/>
     <wire from="(1090,100)" to="(1170,100)"/>
@@ -170,9 +170,9 @@
     <wire from="(990,210)" to="(1000,210)"/>
     <wire from="(990,210)" to="(990,320)"/>
   </circuit>
-  <circuit name="D_LATCH">
+  <circuit name="CONTROL_UNIT__D_LATCH">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="D_LATCH"/>
+    <a name="circuit" val="CONTROL_UNIT__D_LATCH"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(100,200)" name="Pin">
@@ -242,9 +242,9 @@
     <wire from="(540,410)" to="(580,410)"/>
     <wire from="(90,340)" to="(210,340)"/>
   </circuit>
-  <circuit name="MUX_2to1">
+  <circuit name="CONTROL_UNIT__MUX_2to1">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1"/>
+    <a name="circuit" val="CONTROL_UNIT__MUX_2to1"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(100,200)" name="Pin">
@@ -284,9 +284,9 @@
     <wire from="(330,300)" to="(360,300)"/>
     <wire from="(410,280)" to="(520,280)"/>
   </circuit>
-  <circuit name="D_FLIP_FLOP">
+  <circuit name="CONTROL_UNIT__D_FLIP_FLOP">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="D_FLIP_FLOP"/>
+    <a name="circuit" val="CONTROL_UNIT__D_FLIP_FLOP"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1480,500)" name="Pin">
@@ -314,9 +314,9 @@
       <a name="label" val="CLR"/>
     </comp>
     <comp lib="1" loc="(690,520)" name="NOT Gate"/>
-    <comp loc="(1310,500)" name="D_LATCH"/>
-    <comp loc="(530,440)" name="MUX_2to1"/>
-    <comp loc="(940,500)" name="D_LATCH"/>
+    <comp loc="(1310,500)" name="CONTROL_UNIT__D_LATCH"/>
+    <comp loc="(530,440)" name="CONTROL_UNIT__MUX_2to1"/>
+    <comp loc="(940,500)" name="CONTROL_UNIT__D_LATCH"/>
     <wire from="(1090,540)" to="(1090,720)"/>
     <wire from="(1310,500)" to="(1360,500)"/>
     <wire from="(1360,370)" to="(1360,500)"/>
@@ -344,9 +344,9 @@
     <wire from="(970,520)" to="(1090,520)"/>
     <wire from="(970,520)" to="(970,640)"/>
   </circuit>
-  <circuit name="D_RGSTR_4bit">
+  <circuit name="CONTROL_UNIT__D_RGSTR_4bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="D_RGSTR_4bit"/>
+    <a name="circuit" val="CONTROL_UNIT__D_RGSTR_4bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(360,370)" name="Pin">
@@ -385,10 +385,10 @@
       <a name="incoming" val="4"/>
       <a name="spacing" val="4"/>
     </comp>
-    <comp loc="(1150,510)" name="D_FLIP_FLOP"/>
-    <comp loc="(1500,510)" name="D_FLIP_FLOP"/>
-    <comp loc="(1850,510)" name="D_FLIP_FLOP"/>
-    <comp loc="(800,510)" name="D_FLIP_FLOP"/>
+    <comp loc="(1150,510)" name="CONTROL_UNIT__D_FLIP_FLOP"/>
+    <comp loc="(1500,510)" name="CONTROL_UNIT__D_FLIP_FLOP"/>
+    <comp loc="(1850,510)" name="CONTROL_UNIT__D_FLIP_FLOP"/>
+    <comp loc="(800,510)" name="CONTROL_UNIT__D_FLIP_FLOP"/>
     <wire from="(1150,510)" to="(1150,930)"/>
     <wire from="(1200,570)" to="(1200,800)"/>
     <wire from="(1200,570)" to="(1280,570)"/>
@@ -908,7 +908,7 @@
       <a name="enable" val="false"/>
       <a name="select" val="4"/>
     </comp>
-    <comp loc="(470,620)" name="STEP_CNT"/>
+    <comp loc="(470,620)" name="CONTROL_UNIT__STEP_CNT"/>
     <wire from="(1020,590)" to="(1140,590)"/>
     <wire from="(1040,200)" to="(1040,290)"/>
     <wire from="(1040,290)" to="(1050,290)"/>

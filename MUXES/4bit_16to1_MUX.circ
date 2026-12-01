@@ -19,7 +19,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="MUX_16to1_4"/>
+  <main name="C_4bit_16to1_MUX__MUX_16to1_4"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -53,9 +53,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="MUX_16to1_4">
+  <circuit name="C_4bit_16to1_MUX__MUX_16to1_4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_16to1_4"/>
+    <a name="circuit" val="C_4bit_16to1_MUX__MUX_16to1_4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(100,190)" name="Splitter">
@@ -146,11 +146,11 @@
       <a name="appearance" val="classic"/>
       <a name="width" val="4"/>
     </comp>
-    <comp loc="(1010,210)" name="MUX_4to1_4bit"/>
-    <comp loc="(1010,390)" name="MUX_4to1_4bit"/>
-    <comp loc="(1010,560)" name="MUX_4to1_4bit"/>
-    <comp loc="(1010,730)" name="MUX_4to1_4bit"/>
-    <comp loc="(1410,470)" name="MUX_4to1_4bit"/>
+    <comp loc="(1010,210)" name="C_4bit_16to1_MUX__MUX_4to1_4bit"/>
+    <comp loc="(1010,390)" name="C_4bit_16to1_MUX__MUX_4to1_4bit"/>
+    <comp loc="(1010,560)" name="C_4bit_16to1_MUX__MUX_4to1_4bit"/>
+    <comp loc="(1010,730)" name="C_4bit_16to1_MUX__MUX_4to1_4bit"/>
+    <comp loc="(1410,470)" name="C_4bit_16to1_MUX__MUX_4to1_4bit"/>
     <wire from="(100,120)" to="(100,190)"/>
     <wire from="(1010,210)" to="(1160,210)"/>
     <wire from="(1010,390)" to="(1140,390)"/>
@@ -205,9 +205,9 @@
     <wire from="(790,200)" to="(790,210)"/>
     <wire from="(80,120)" to="(100,120)"/>
   </circuit>
-  <circuit name="MUX_2to1_4bit">
+  <circuit name="C_4bit_16to1_MUX__MUX_2to1_4bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_2to1_4bit"/>
+    <a name="circuit" val="C_4bit_16to1_MUX__MUX_2to1_4bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1040,570)" name="Splitter">
@@ -345,9 +345,9 @@
     <wire from="(940,370)" to="(940,580)"/>
     <wire from="(940,580)" to="(1020,580)"/>
   </circuit>
-  <circuit name="MUX_4to1_4bit">
+  <circuit name="C_4bit_16to1_MUX__MUX_4to1_4bit">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="MUX_4to1_4bit"/>
+    <a name="circuit" val="C_4bit_16to1_MUX__MUX_4to1_4bit"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1330,400)" name="Pin">
@@ -385,9 +385,9 @@
     <comp lib="0" loc="(820,170)" name="Splitter">
       <a name="facing" val="south"/>
     </comp>
-    <comp loc="(1230,400)" name="MUX_2to1_4bit"/>
-    <comp loc="(840,360)" name="MUX_2to1_4bit"/>
-    <comp loc="(840,490)" name="MUX_2to1_4bit"/>
+    <comp loc="(1230,400)" name="C_4bit_16to1_MUX__MUX_2to1_4bit"/>
+    <comp loc="(840,360)" name="C_4bit_16to1_MUX__MUX_2to1_4bit"/>
+    <comp loc="(840,490)" name="C_4bit_16to1_MUX__MUX_2to1_4bit"/>
     <wire from="(1010,200)" to="(1010,400)"/>
     <wire from="(1230,400)" to="(1330,400)"/>
     <wire from="(170,220)" to="(190,220)"/>

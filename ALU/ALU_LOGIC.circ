@@ -19,7 +19,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="ALU_LOGIC4"/>
+  <main name="ALU_LOGIC__ALU_LOGIC4"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -53,9 +53,9 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="ALU_LOGIC4">
+  <circuit name="ALU_LOGIC__ALU_LOGIC4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="ALU_LOGIC4"/>
+    <a name="circuit" val="ALU_LOGIC__ALU_LOGIC4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(120,280)" name="Pin">
@@ -110,12 +110,12 @@
       <a name="type" val="output"/>
       <a name="width" val="4"/>
     </comp>
-    <comp loc="(640,280)" name="NOT4"/>
-    <comp loc="(640,350)" name="OR4"/>
-    <comp loc="(640,440)" name="NOR4"/>
-    <comp loc="(640,530)" name="AND4"/>
-    <comp loc="(640,620)" name="NAND4"/>
-    <comp loc="(640,710)" name="XOR4"/>
+    <comp loc="(640,280)" name="ALU_LOGIC__NOT4"/>
+    <comp loc="(640,350)" name="ALU_LOGIC__OR4"/>
+    <comp loc="(640,440)" name="ALU_LOGIC__NOR4"/>
+    <comp loc="(640,530)" name="ALU_LOGIC__AND4"/>
+    <comp loc="(640,620)" name="ALU_LOGIC__NAND4"/>
+    <comp loc="(640,710)" name="ALU_LOGIC__XOR4"/>
     <wire from="(120,280)" to="(320,280)"/>
     <wire from="(120,330)" to="(290,330)"/>
     <wire from="(290,330)" to="(290,370)"/>
@@ -146,9 +146,9 @@
     <wire from="(640,620)" to="(730,620)"/>
     <wire from="(640,710)" to="(730,710)"/>
   </circuit>
-  <circuit name="OR4">
+  <circuit name="ALU_LOGIC__OR4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="OR4"/>
+    <a name="circuit" val="ALU_LOGIC__OR4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(180,630)" name="Pin">
@@ -228,9 +228,9 @@
     <wire from="(870,420)" to="(960,420)"/>
     <wire from="(960,420)" to="(960,790)"/>
   </circuit>
-  <circuit name="AND4">
+  <circuit name="ALU_LOGIC__AND4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="AND4"/>
+    <a name="circuit" val="ALU_LOGIC__AND4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(290,1420)" name="Pin">
@@ -312,9 +312,9 @@
     <wire from="(940,860)" to="(990,860)"/>
     <wire from="(980,970)" to="(980,1380)"/>
   </circuit>
-  <circuit name="NAND4">
+  <circuit name="ALU_LOGIC__NAND4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="NAND4"/>
+    <a name="circuit" val="ALU_LOGIC__NAND4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(180,630)" name="Pin">
@@ -394,9 +394,9 @@
     <wire from="(880,420)" to="(960,420)"/>
     <wire from="(960,420)" to="(960,790)"/>
   </circuit>
-  <circuit name="NOR4">
+  <circuit name="ALU_LOGIC__NOR4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="NOR4"/>
+    <a name="circuit" val="ALU_LOGIC__NOR4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(180,630)" name="Pin">
@@ -476,9 +476,9 @@
     <wire from="(880,420)" to="(960,420)"/>
     <wire from="(960,420)" to="(960,790)"/>
   </circuit>
-  <circuit name="NOT4">
+  <circuit name="ALU_LOGIC__NOT4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="NOT4"/>
+    <a name="circuit" val="ALU_LOGIC__NOT4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(180,630)" name="Pin">
@@ -533,9 +533,9 @@
     <wire from="(850,410)" to="(960,410)"/>
     <wire from="(960,410)" to="(960,790)"/>
   </circuit>
-  <circuit name="XOR4">
+  <circuit name="ALU_LOGIC__XOR4">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="XOR4"/>
+    <a name="circuit" val="ALU_LOGIC__XOR4"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(180,630)" name="Pin">
