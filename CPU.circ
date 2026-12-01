@@ -4,14 +4,8 @@
 
   <lib desc="#Wiring" name="0">
     <tool name="Splitter">
-      <a name="bit1" val="0"/>
-      <a name="bit2" val="0"/>
-      <a name="bit3" val="0"/>
-      <a name="bit4" val="1"/>
-      <a name="bit5" val="1"/>
-      <a name="bit6" val="1"/>
-      <a name="bit7" val="1"/>
-      <a name="incoming" val="8"/>
+      <a name="fanout" val="3"/>
+      <a name="incoming" val="3"/>
     </tool>
     <tool name="Pin">
       <a name="appearance" val="classic"/>
@@ -32,14 +26,14 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <lib desc="file#REGISTERS/REG_BANK.circ" name="13"/>
-  <lib desc="file#REGISTERS/INSTR_REG.circ" name="14"/>
-  <lib desc="file#CONTROL_UNIT/CONTROL_UNIT.circ" name="15"/>
+  <lib desc="file#MEMORY/ROM_PRGR.circ" name="13"/>
+  <lib desc="file#MEMORY/RAM_DATA.circ" name="14"/>
+  <lib desc="file#REGISTERS/INSTR_REG.circ" name="15"/>
   <lib desc="file#ALU/ALU_HAL.circ" name="16"/>
-  <lib desc="file#MEMORY/ROM_PRGR.circ" name="17"/>
-  <lib desc="file#MEMORY/RAM_DATA.circ" name="18"/>
+  <lib desc="file#REGISTERS/PROGRAM_COUNTER.circ" name="17"/>
+  <lib desc="file#CONTROL_UNIT/CONTROL_UNIT.circ" name="18"/>
   <lib desc="file#REGISTERS/FLAGS_RGSTR.circ" name="19"/>
-  <lib desc="file#REGISTERS/PROGRAM_COUNTER.circ" name="20"/>
+  <lib desc="file#REGISTERS/REG_BANK.circ" name="20"/>
   <main name="CPU_4BIT"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
@@ -248,18 +242,18 @@
       <a name="facing" val="east"/>
       <a name="label" val="IR_WE"/>
     </comp>
-    <comp lib="13" loc="(2320,1010)" name="REG_BANK"/>
-    <comp lib="14" loc="(1240,790)" name="INSTR_REG"/>
-    <comp lib="15" loc="(1850,790)" name="CONTROL_UNIT"/>
+    <comp lib="13" loc="(1240,690)" name="ROM_PRGR"/>
+    <comp lib="14" loc="(1710,520)" name="RAM_DATA"/>
+    <comp lib="15" loc="(1240,790)" name="INSTR_REG"/>
     <comp lib="16" loc="(2620,990)" name="ALU"/>
-    <comp lib="17" loc="(1240,690)" name="ROM_PRGR"/>
-    <comp lib="18" loc="(1710,520)" name="RAM_DATA"/>
+    <comp lib="17" loc="(1230,490)" name="PROGRAM_COUNTER"/>
+    <comp lib="18" loc="(1850,790)" name="CONTROL_UNIT"/>
     <comp lib="19" loc="(3060,990)" name="FLAGS_RGSTR"/>
     <comp lib="2" loc="(3000,700)" name="Multiplexer">
       <a name="select" val="2"/>
       <a name="width" val="4"/>
     </comp>
-    <comp lib="20" loc="(1230,490)" name="PROGRAM_COUNTER"/>
+    <comp lib="20" loc="(2320,1010)" name="REG_BANK"/>
     <wire from="(1010,640)" to="(1010,690)"/>
     <wire from="(1010,640)" to="(1250,640)"/>
     <wire from="(1010,690)" to="(1020,690)"/>
@@ -331,10 +325,10 @@
     <wire from="(2060,1090)" to="(2100,1090)"/>
     <wire from="(2060,1110)" to="(2100,1110)"/>
     <wire from="(2070,1010)" to="(2100,1010)"/>
-    <wire from="(2320,1010)" to="(2400,1010)"/>
-    <wire from="(2320,1030)" to="(2340,1030)"/>
-    <wire from="(2340,1030)" to="(2340,1210)"/>
-    <wire from="(2340,1030)" to="(2400,1030)"/>
+    <wire from="(2320,1010)" to="(2340,1010)"/>
+    <wire from="(2320,1030)" to="(2400,1030)"/>
+    <wire from="(2340,1010)" to="(2340,1210)"/>
+    <wire from="(2340,1010)" to="(2400,1010)"/>
     <wire from="(2350,980)" to="(2350,990)"/>
     <wire from="(2350,990)" to="(2400,990)"/>
     <wire from="(2550,520)" to="(2550,700)"/>
