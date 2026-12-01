@@ -102,8 +102,8 @@
       <a name="appearance" val="classic"/>
       <a name="label" val="CLR"/>
     </comp>
-    <comp lib="0" loc="(230,260)" name="Clock">
-      <a name="appearance" val="NewPins"/>
+    <comp lib="0" loc="(230,260)" name="Pin">
+      <a name="appearance" val="classic"/>
       <a name="label" val="CLK"/>
     </comp>
     <comp lib="2" loc="(1170,500)" name="Multiplexer">

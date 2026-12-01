@@ -27,7 +27,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="main"/>
+  <main name="ALU"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -61,55 +61,6 @@
     <tool name="D Flip-Flop"/>
     <tool name="Register"/>
   </toolbar>
-  <circuit name="main">
-    <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="main"/>
-    <a name="circuitnamedboxfixedsize" val="true"/>
-    <a name="simulationFrequency" val="1.0"/>
-    <comp lib="0" loc="(150,310)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="label" val="S"/>
-      <a name="width" val="4"/>
-    </comp>
-    <comp lib="0" loc="(150,350)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="label" val="A"/>
-      <a name="width" val="4"/>
-    </comp>
-    <comp lib="0" loc="(150,380)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="label" val="B"/>
-      <a name="width" val="4"/>
-    </comp>
-    <comp lib="0" loc="(170,450)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="south"/>
-      <a name="type" val="output"/>
-      <a name="width" val="4"/>
-    </comp>
-    <comp lib="0" loc="(220,430)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="south"/>
-      <a name="type" val="output"/>
-      <a name="width" val="4"/>
-    </comp>
-    <comp loc="(560,340)" name="ALU"/>
-    <wire from="(150,310)" to="(300,310)"/>
-    <wire from="(150,350)" to="(300,350)"/>
-    <wire from="(150,380)" to="(340,380)"/>
-    <wire from="(170,450)" to="(170,620)"/>
-    <wire from="(170,620)" to="(710,620)"/>
-    <wire from="(220,430)" to="(220,600)"/>
-    <wire from="(220,600)" to="(760,600)"/>
-    <wire from="(300,310)" to="(300,340)"/>
-    <wire from="(300,340)" to="(340,340)"/>
-    <wire from="(300,350)" to="(300,360)"/>
-    <wire from="(300,360)" to="(340,360)"/>
-    <wire from="(560,340)" to="(760,340)"/>
-    <wire from="(560,360)" to="(710,360)"/>
-    <wire from="(710,360)" to="(710,620)"/>
-    <wire from="(760,340)" to="(760,600)"/>
-  </circuit>
   <circuit name="MUX_2to1_4bit">
     <a name="appearance" val="logisim_evolution"/>
     <a name="circuit" val="MUX_2to1_4bit"/>
